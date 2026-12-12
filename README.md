@@ -13,3 +13,6 @@
 ## Структура проекта
 
 --- 
+- info.txt
+- contact.txt
+- README.md
