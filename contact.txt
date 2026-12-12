@@ -1,6 +1,13 @@
+
 CONTACT FROM
 
 Full Name
 Email
 Phone
 Message
+
+CONTACT information
+
+Name: Ivan Ivanov
+EMAIL: ivan@example.com
+
